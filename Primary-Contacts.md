@@ -7,6 +7,7 @@ ETDA Workflow primary contacts:
 **Schreyer Honors College** - eHT Electronic Honors Theses
 
 * Richard Stoller, [rjs27@psu.edu](mailto:rjs27@psu.edu)
+* Sarah Richards
 
 **Millenium Scholars** - Millennium Scholars Theses
 
