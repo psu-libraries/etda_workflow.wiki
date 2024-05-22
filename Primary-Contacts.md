@@ -11,6 +11,7 @@ ETDA Workflow primary contacts:
 **Millenium Scholars** - Millennium Scholars Theses
 
 * Georjanne Rosa, [gpw114@psu.edu](mailto:gpw114@psu.edu)
+* Latisha Franklin, lpf113@psu.edu
 
 **SSET**
  - School of Science Engineering and Technology Theses
